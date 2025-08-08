@@ -1,0 +1,89 @@
+.mobile-app {
+    margin-top: 30px;
+    background-color: rgb(255, 183, 0);
+    height: 40vw;
+    position: relative;
+    overflow: hidden;
+}
+
+.mobile-app-content {
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    justify-content: center;
+    gap: 30px;
+    width: 70%;
+    margin: 50px auto;
+}
+
+.mobile-app-left {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.mobile-app-left h3 {
+    font-size: max(2vw, 18px);
+    font-weight: 450;
+    color: rgb(94, 64, 0);
+}
+
+.mobile-app-left h2 {
+    font-size: max(4.2vw, 22px);
+    font-weight: bolder;
+    color: rgb(68, 46, 9);
+}
+
+.mobile-app-left p {
+    font-size: 1.1vw;
+}
+
+.content-image {
+    display: flex;
+    gap: 20px;
+}
+
+.content-image img {
+    width: max(16vw, 22px);
+    cursor: pointer;
+}
+
+.mobile-app-image img {
+    width: max(42vw, 122px);
+}
+
+@media (max-width:750px) {
+    .mobile-app {
+        height: 60vw;
+    }
+
+    .mobile-app-content {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .mobile-app-image img {
+        display: none;
+    }
+
+    .mobile-app-left {
+        justify-content: center;
+        align-items: center;
+    }
+
+    .mobile-app-left h3 {
+        font-size: 13px;
+    }
+
+    .mobile-app-left h2 {
+        font-size: 33px;
+    }
+
+    .mobile-app-left p {
+        font-size: 13px;
+        text-align: center;
+    }
+    .content-image img {
+        width: 22vw;
+    }
+}
